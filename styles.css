@@ -1,0 +1,69 @@
+.summary-list {
+  list-style: none;          /* remove bullets */
+  display: flex;             /* side by side */
+  justify-content: center;   /* center  group */
+  gap: 2rem;                 /* space between items */
+  padding: 0; 
+}
+
+
+.resume-title {
+  text-align: center; 
+  text-decoration: underline;  
+}
+
+header img { /* For image on the right */
+    float: right;
+    max-width: 123px;
+}
+hr {
+  border: 1px solid black; /* horizontal line */
+}
+body {
+  background-color: white;
+}
+.left-section, .right-section {
+  width: 50%;  /* each column takes 50% of the page */
+}
+.left-section {
+  text-align: left;
+}
+
+.right-section {
+  text-align: left;  
+}
+.resume-container {
+  display: flex;
+  justify-content: space-between; /* separates left and right */
+  align-items: flex-start;        /* align items at the top */
+  gap: 3rem;                      /* space between columns */
+  padding: 20px;
+}
+
+.experience-container {
+  display: flex;
+  justify-content: space-between; /* separates left and right */
+  align-items: flex-start;
+  gap: 3rem; /* space between columns */
+  padding: 20px;
+}
+
+.left-section, .right-section {
+  width: 45%;
+} 
+
+.left-section h1, .right-section h1 {
+  text-align: center;
+  text-decoration: underline;
+}
+
+.left-section ul, .right-section ul {
+  list-style: disc;
+  margin-left: 20px;
+}
+
+body {
+  font-family: 'Times New Roman', sans-serif;
+}
+
+
